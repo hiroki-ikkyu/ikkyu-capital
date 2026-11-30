@@ -1,21 +1,21 @@
 {
-  "updated": "2026-11-29T11:25:07+09:00",
+  "updated": "2026-11-30T11:50:44+09:00",
   "alerts": [
     {
       "commodity": "copper",
       "name": "LME Copper",
-      "current": 5.517,
-      "change_pct": 3.46,
-      "price_alert": "⚠️ 急騰",
+      "current": 5.597,
+      "change_pct": 1.45,
+      "price_alert": "📈 上昇",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)に影響。LME銅$100変動で±¥25億",
-      "severity": "high"
+      "severity": "medium"
     },
     {
       "commodity": "gold",
       "name": "Gold",
-      "current": 3639.6,
-      "change_pct": 2.94,
+      "current": 3691.6,
+      "change_pct": 1.43,
       "price_alert": "📈 上昇",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)の副産物利益に影響。金$100/ozで±¥80億",
@@ -24,8 +24,8 @@
     {
       "commodity": "wti",
       "name": "WTI Crude",
-      "current": 83.08,
-      "change_pct": -0.72,
+      "current": 83.41,
+      "change_pct": 0.4,
       "price_alert": "→ 横ばい",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
@@ -34,23 +34,23 @@
     {
       "commodity": "brent",
       "name": "Brent Crude",
-      "current": 95.44,
-      "change_pct": 0.88,
-      "price_alert": "→ 横ばい",
+      "current": 91.14,
+      "change_pct": -4.51,
+      "price_alert": "⚠️ 急落",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
-      "severity": "low"
+      "severity": "high"
     },
     {
       "commodity": "usdjpy",
       "name": "USD/JPY",
-      "current": 159.51,
-      "change_pct": 0.15,
+      "current": 159.4,
+      "change_pct": 0.08,
       "price_alert": "→ 横ばい",
       "trend": "🔼 上昇トレンド（MA20>MA60）",
       "impact": "INPEX/日本製鉄/住友鉱山に影響。1円変動で各社±¥15-30億",
       "severity": "low"
     }
   ],
-  "summary": "銅は3.46%上昇、下降トレンド。金は2.94%上昇、下降トレンド。WTI原油は0.72%下落、下降トレンド。ブレント原油は0.88%上昇、下降トレンド。ドル円は0.15%上昇、上昇トレンド。"
+  "summary": "銅は1.45%上昇、下降トレンド。金は1.43%上昇、下降トレンド。WTI原油は0.40%上昇、下降トレンド。ブレント原油は4.51%下落、下降トレンド。ドル円は0.08%上昇、上昇トレンド。"
 }
