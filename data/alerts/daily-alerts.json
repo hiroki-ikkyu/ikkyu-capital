@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T19:04:03+09:00",
+  "updated": "2026-12-03T01:55:36+09:00",
   "alerts": [
     {
       "commodity": "copper",
       "name": "LME Copper",
-      "current": 5.598,
-      "change_pct": 2.49,
+      "current": 5.634,
+      "change_pct": 2.36,
       "price_alert": "📈 上昇",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)に影響。LME銅$100変動で±¥25億",
@@ -14,18 +14,18 @@
     {
       "commodity": "gold",
       "name": "Gold",
-      "current": 3674.2,
-      "change_pct": 0.23,
-      "price_alert": "→ 横ばい",
+      "current": 3668.2,
+      "change_pct": 1.12,
+      "price_alert": "📈 上昇",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)の副産物利益に影響。金$100/ozで±¥80億",
-      "severity": "low"
+      "severity": "medium"
     },
     {
       "commodity": "wti",
       "name": "WTI Crude",
-      "current": 83.21,
-      "change_pct": 0.98,
+      "current": 86.74,
+      "change_pct": 0.38,
       "price_alert": "→ 横ばい",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
@@ -34,23 +34,23 @@
     {
       "commodity": "brent",
       "name": "Brent Crude",
-      "current": 89.08,
-      "change_pct": -6.88,
-      "price_alert": "⚠️ 急落",
+      "current": 92.61,
+      "change_pct": -2.3,
+      "price_alert": "📉 下落",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
-      "severity": "high"
+      "severity": "medium"
     },
     {
       "commodity": "usdjpy",
       "name": "USD/JPY",
-      "current": 159.69,
-      "change_pct": 0.08,
+      "current": 160.94,
+      "change_pct": 0.83,
       "price_alert": "→ 横ばい",
       "trend": "🔼 上昇トレンド（MA20>MA60）",
       "impact": "INPEX/日本製鉄/住友鉱山に影響。1円変動で各社±¥15-30億",
       "severity": "low"
     }
   ],
-  "summary": "銅は2.49%上昇、下降トレンド。金は0.23%上昇、下降トレンド。WTI原油は0.98%上昇、下降トレンド。ブレント原油は6.88%下落、下降トレンド。ドル円は0.08%上昇、上昇トレンド。"
+  "summary": "銅は2.36%上昇、下降トレンド。金は1.12%上昇、下降トレンド。WTI原油は0.38%上昇、下降トレンド。ブレント原油は2.30%下落、下降トレンド。ドル円は0.83%上昇、上昇トレンド。"
 }
