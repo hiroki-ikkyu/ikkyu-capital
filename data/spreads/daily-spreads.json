@@ -1,17 +1,13 @@
 {
-  "updated": "2026-12-05T11:58:34+09:00",
+  "updated": "2026-12-06T11:32:10+09:00",
   "spreads": {
     "brent_wti": {
       "name": "Brent-WTI Spread",
       "unit": "$/bbl",
-      "current": 8.37,
+      "current": 8.48,
       "prev": 8.58,
-      "change": -0.21,
+      "change": -0.1,
       "history": [
-        {
-          "date": "2024-12-04",
-          "value": 3.77
-        },
         {
           "date": "2024-12-05",
           "value": 3.79
@@ -2022,14 +2018,14 @@
         },
         {
           "date": "2026-12-04",
-          "value": 8.37
+          "value": 8.48
         }
       ]
     },
     "gold_copper_ratio": {
       "name": "Gold/Copper Ratio",
-      "current": 0.3053,
-      "ma20": 0.2965,
+      "current": 0.3077,
+      "ma20": 0.2966,
       "interpretation": "リスクオフ傾向"
     }
   },
