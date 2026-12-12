@@ -1,21 +1,17 @@
 {
-  "updated": "2026-12-11T20:00:13+09:00",
+  "updated": "2026-12-12T20:18:37+09:00",
   "commodities": {
     "copper": {
       "name": "LME Copper",
       "unit": "$/lb",
-      "current": 5.535,
+      "current": 5.389,
       "prev_close": 5.475,
-      "change_pct": 1.1,
+      "change_pct": -1.57,
       "week_ago": 5.578,
       "month_ago": 6.2745,
-      "ma20": 5.5982,
-      "ma60": 6.2137,
+      "ma20": 5.5909,
+      "ma60": 6.2113,
       "history": [
-        {
-          "date": "2024-12-11",
-          "value": 4.214
-        },
         {
           "date": "2024-12-12",
           "value": 4.195
@@ -2026,25 +2022,21 @@
         },
         {
           "date": "2026-12-11",
-          "value": 5.535
+          "value": 5.389
         }
       ]
     },
     "gold": {
       "name": "Gold",
       "unit": "$/oz",
-      "current": 3753.1,
+      "current": 3743.7,
       "prev_close": 3745.8,
-      "change_pct": 0.19,
+      "change_pct": -0.06,
       "week_ago": 3783.3,
       "month_ago": 4000.5,
-      "ma20": 3717.24,
-      "ma60": 3997.83,
+      "ma20": 3716.77,
+      "ma60": 3997.67,
       "history": [
-        {
-          "date": "2024-12-11",
-          "value": 2756.7
-        },
         {
           "date": "2024-12-12",
           "value": 2709.4
@@ -4055,7 +4047,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 3753.1
+          "value": 3743.7
         }
       ]
     },
@@ -4070,10 +4062,6 @@
       "ma20": 83.4,
       "ma60": 90.89,
       "history": [
-        {
-          "date": "2024-12-11",
-          "value": 70.29
-        },
         {
           "date": "2024-12-12",
           "value": 70.02
@@ -6091,18 +6079,14 @@
     "brent": {
       "name": "Brent Crude",
       "unit": "$/bbl",
-      "current": 83.29,
+      "current": 84.77,
       "prev_close": 90.18,
-      "change_pct": -7.64,
+      "change_pct": -6.0,
       "week_ago": 91.63,
       "month_ago": 92.76,
-      "ma20": 92.15,
-      "ma60": 100.46,
+      "ma20": 92.22,
+      "ma60": 100.48,
       "history": [
-        {
-          "date": "2024-12-11",
-          "value": 73.52
-        },
         {
           "date": "2024-12-12",
           "value": 73.41
@@ -8113,19 +8097,19 @@
         },
         {
           "date": "2026-12-11",
-          "value": 83.29
+          "value": 84.77
         }
       ]
     },
     "usdjpy": {
       "name": "USD/JPY",
       "unit": "¥/$",
-      "current": 161.22,
+      "current": 161.56,
       "prev_close": 161.09,
-      "change_pct": 0.08,
+      "change_pct": 0.29,
       "week_ago": 160.93,
       "month_ago": 159.73,
-      "ma20": 159.96,
+      "ma20": 159.97,
       "ma60": 158.65,
       "history": [
         {
@@ -10198,7 +10182,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 161.22
+          "value": 161.56
         }
       ]
     }
