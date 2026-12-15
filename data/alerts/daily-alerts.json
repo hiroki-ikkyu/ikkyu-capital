@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-14T18:36:38+09:00",
+  "updated": "2026-12-16T00:33:00+09:00",
   "alerts": [
     {
       "commodity": "copper",
       "name": "LME Copper",
-      "current": 5.394,
-      "change_pct": 0.09,
-      "price_alert": "→ 横ばい",
+      "current": 5.3245,
+      "change_pct": 1.71,
+      "price_alert": "📈 上昇",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)に影響。LME銅$100変動で±¥25億",
-      "severity": "low"
+      "severity": "medium"
     },
     {
       "commodity": "gold",
       "name": "Gold",
-      "current": 3713.3,
-      "change_pct": -0.81,
+      "current": 3713.9,
+      "change_pct": 0.66,
       "price_alert": "→ 横ばい",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)の副産物利益に影響。金$100/ozで±¥80億",
@@ -24,18 +24,18 @@
     {
       "commodity": "wti",
       "name": "WTI Crude",
-      "current": 77.95,
-      "change_pct": 0.97,
-      "price_alert": "→ 横ばい",
+      "current": 76.42,
+      "change_pct": -1.42,
+      "price_alert": "📉 下落",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
-      "severity": "low"
+      "severity": "medium"
     },
     {
       "commodity": "brent",
       "name": "Brent Crude",
-      "current": 83.88,
-      "change_pct": -1.05,
+      "current": 82.3,
+      "change_pct": -2.93,
       "price_alert": "📉 下落",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
@@ -44,13 +44,13 @@
     {
       "commodity": "usdjpy",
       "name": "USD/JPY",
-      "current": 161.85,
-      "change_pct": 0.18,
+      "current": 161.93,
+      "change_pct": 0.32,
       "price_alert": "→ 横ばい",
       "trend": "🔼 上昇トレンド（MA20>MA60）",
       "impact": "INPEX/日本製鉄/住友鉱山に影響。1円変動で各社±¥15-30億",
       "severity": "low"
     }
   ],
-  "summary": "銅は0.09%上昇、下降トレンド。金は0.81%下落、下降トレンド。WTI原油は0.97%上昇、下降トレンド。ブレント原油は1.05%下落、下降トレンド。ドル円は0.18%上昇、上昇トレンド。"
+  "summary": "銅は1.71%上昇、下降トレンド。金は0.66%上昇、下降トレンド。WTI原油は1.42%下落、下降トレンド。ブレント原油は2.93%下落、下降トレンド。ドル円は0.32%上昇、上昇トレンド。"
 }
