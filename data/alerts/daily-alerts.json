@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-18T09:52:38+09:00",
+  "updated": "2026-12-19T09:47:06+09:00",
   "alerts": [
     {
       "commodity": "copper",
       "name": "LME Copper",
-      "current": 5.479,
-      "change_pct": 4.91,
-      "price_alert": "⚠️ 急騰",
+      "current": 5.4665,
+      "change_pct": 1.02,
+      "price_alert": "📈 上昇",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)に影響。LME銅$100変動で±¥25億",
-      "severity": "high"
+      "severity": "medium"
     },
     {
       "commodity": "gold",
       "name": "Gold",
-      "current": 3707.4,
-      "change_pct": 1.89,
-      "price_alert": "📈 上昇",
+      "current": 3675.1,
+      "change_pct": -1.59,
+      "price_alert": "📉 下落",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)の副産物利益に影響。金$100/ozで±¥80億",
       "severity": "medium"
@@ -24,19 +24,19 @@
     {
       "commodity": "wti",
       "name": "WTI Crude",
-      "current": 80.6,
-      "change_pct": 2.88,
-      "price_alert": "📈 上昇",
+      "current": 81.05,
+      "change_pct": -0.56,
+      "price_alert": "→ 横ばい",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
-      "severity": "medium"
+      "severity": "low"
     },
     {
       "commodity": "brent",
       "name": "Brent Crude",
-      "current": 87.35,
-      "change_pct": 1.36,
-      "price_alert": "📈 上昇",
+      "current": 88.23,
+      "change_pct": -1.59,
+      "price_alert": "📉 下落",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
       "severity": "medium"
@@ -44,13 +44,13 @@
     {
       "commodity": "usdjpy",
       "name": "USD/JPY",
-      "current": 161.44,
-      "change_pct": -0.43,
+      "current": 161.5,
+      "change_pct": -0.4,
       "price_alert": "→ 横ばい",
       "trend": "🔼 上昇トレンド（MA20>MA60）",
       "impact": "INPEX/日本製鉄/住友鉱山に影響。1円変動で各社±¥15-30億",
       "severity": "low"
     }
   ],
-  "summary": "銅は4.91%上昇、下降トレンド。金は1.89%上昇、下降トレンド。WTI原油は2.88%上昇、下降トレンド。ブレント原油は1.36%上昇、下降トレンド。ドル円は0.43%下落、上昇トレンド。"
+  "summary": "銅は1.02%上昇、下降トレンド。金は1.59%下落、下降トレンド。WTI原油は0.56%下落、下降トレンド。ブレント原油は1.59%下落、下降トレンド。ドル円は0.40%下落、上昇トレンド。"
 }
