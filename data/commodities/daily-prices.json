@@ -1,21 +1,17 @@
 {
-  "updated": "2026-12-20T08:56:50+09:00",
+  "updated": "2026-12-21T09:34:15+09:00",
   "commodities": {
     "copper": {
       "name": "LME Copper",
       "unit": "$/lb",
-      "current": 5.383,
-      "prev_close": 5.4115,
-      "change_pct": -0.53,
-      "week_ago": 5.389,
-      "month_ago": 5.6595,
-      "ma20": 5.4488,
-      "ma60": 6.0952,
+      "current": 5.494,
+      "prev_close": 5.383,
+      "change_pct": 2.06,
+      "week_ago": 5.235,
+      "month_ago": 5.625,
+      "ma20": 5.4497,
+      "ma60": 6.0752,
       "history": [
-        {
-          "date": "2024-12-19",
-          "value": 4.0205
-        },
         {
           "date": "2024-12-20",
           "value": 4.041
@@ -2023,24 +2019,24 @@
         {
           "date": "2026-12-18",
           "value": 5.383
+        },
+        {
+          "date": "2026-12-20",
+          "value": 5.494
         }
       ]
     },
     "gold": {
       "name": "Gold",
       "unit": "$/oz",
-      "current": 3677.9,
-      "prev_close": 3734.6,
-      "change_pct": -1.52,
-      "week_ago": 3743.7,
-      "month_ago": 3741.9,
-      "ma20": 3689.18,
-      "ma60": 3942.29,
+      "current": 3699.4,
+      "prev_close": 3677.9,
+      "change_pct": 0.58,
+      "week_ago": 3689.6,
+      "month_ago": 3685.5,
+      "ma20": 3698.38,
+      "ma60": 3931.93,
       "history": [
-        {
-          "date": "2024-12-19",
-          "value": 2608.1
-        },
         {
           "date": "2024-12-20",
           "value": 2645.1
@@ -4048,24 +4044,24 @@
         {
           "date": "2026-12-18",
           "value": 3677.9
+        },
+        {
+          "date": "2026-12-20",
+          "value": 3699.4
         }
       ]
     },
     "wti": {
       "name": "WTI Crude",
       "unit": "$/bbl",
-      "current": 81.25,
-      "prev_close": 81.51,
-      "change_pct": -0.32,
-      "week_ago": 77.2,
-      "month_ago": 83.26,
-      "ma20": 81.8,
-      "ma60": 89.51,
+      "current": 81.26,
+      "prev_close": 81.25,
+      "change_pct": 0.01,
+      "week_ago": 77.52,
+      "month_ago": 83.21,
+      "ma20": 81.66,
+      "ma60": 89.32,
       "history": [
-        {
-          "date": "2024-12-19",
-          "value": 69.91
-        },
         {
           "date": "2024-12-20",
           "value": 69.46
@@ -6073,24 +6069,24 @@
         {
           "date": "2026-12-18",
           "value": 81.25
+        },
+        {
+          "date": "2026-12-20",
+          "value": 81.26
         }
       ]
     },
     "brent": {
       "name": "Brent Crude",
       "unit": "$/bbl",
-      "current": 90.02,
-      "prev_close": 89.66,
-      "change_pct": 0.4,
-      "week_ago": 84.77,
-      "month_ago": 91.95,
-      "ma20": 90.64,
-      "ma60": 99.16,
+      "current": 88.47,
+      "prev_close": 90.02,
+      "change_pct": -1.72,
+      "week_ago": 84.78,
+      "month_ago": 91.98,
+      "ma20": 90.44,
+      "ma60": 98.9,
       "history": [
-        {
-          "date": "2024-12-19",
-          "value": 72.88
-        },
         {
           "date": "2024-12-20",
           "value": 72.94
@@ -8098,32 +8094,24 @@
         {
           "date": "2026-12-18",
           "value": 90.02
+        },
+        {
+          "date": "2026-12-20",
+          "value": 88.47
         }
       ]
     },
     "usdjpy": {
       "name": "USD/JPY",
       "unit": "¥/$",
-      "current": 161.5,
-      "prev_close": 162.14,
-      "change_pct": -0.4,
-      "week_ago": 161.56,
-      "month_ago": 159.38,
-      "ma20": 160.51,
-      "ma60": 158.98,
+      "current": 161.6,
+      "prev_close": 161.5,
+      "change_pct": 0.07,
+      "week_ago": 161.41,
+      "month_ago": 159.71,
+      "ma20": 160.64,
+      "ma60": 159.05,
       "history": [
-        {
-          "date": "2024-12-18",
-          "value": 153.57
-        },
-        {
-          "date": "2024-12-19",
-          "value": 154.67
-        },
-        {
-          "date": "2024-12-20",
-          "value": 157.64
-        },
         {
           "date": "2024-12-23",
           "value": 156.53
@@ -10183,6 +10171,10 @@
         {
           "date": "2026-12-18",
           "value": 161.5
+        },
+        {
+          "date": "2026-12-21",
+          "value": 161.6
         }
       ]
     }
