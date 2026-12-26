@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-25T10:31:02+09:00",
+  "updated": "2026-12-26T10:28:15+09:00",
   "commodities": {
     "copper": {
       "name": "LME Copper",
       "unit": "$/lb",
-      "current": 5.5135,
+      "current": 5.455,
       "prev_close": 5.411,
-      "change_pct": 1.89,
+      "change_pct": 0.81,
       "week_ago": 5.4115,
       "month_ago": 5.3625,
-      "ma20": 5.4453,
-      "ma60": 6.018,
+      "ma20": 5.4424,
+      "ma60": 6.017,
       "history": [
         {
           "date": "2024-12-26",
@@ -2022,7 +2022,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 5.5135
+          "value": 5.455
         }
       ]
     },
@@ -6079,13 +6079,13 @@
     "brent": {
       "name": "Brent Crude",
       "unit": "$/bbl",
-      "current": 88.22,
+      "current": 90.8,
       "prev_close": 90.65,
-      "change_pct": -2.68,
+      "change_pct": 0.17,
       "week_ago": 89.66,
       "month_ago": 91.4,
-      "ma20": 90.41,
-      "ma60": 98.29,
+      "ma20": 90.54,
+      "ma60": 98.33,
       "history": [
         {
           "date": "2024-12-26",
@@ -8097,20 +8097,20 @@
         },
         {
           "date": "2026-12-24",
-          "value": 88.22
+          "value": 90.8
         }
       ]
     },
     "usdjpy": {
       "name": "USD/JPY",
       "unit": "¥/$",
-      "current": 161.91,
-      "prev_close": 161.81,
-      "change_pct": 0.06,
-      "week_ago": 161.5,
-      "month_ago": 159.21,
-      "ma20": 161.16,
-      "ma60": 159.33,
+      "current": 161.81,
+      "prev_close": 161.61,
+      "change_pct": 0.12,
+      "week_ago": 162.14,
+      "month_ago": 159.26,
+      "ma20": 161.03,
+      "ma60": 159.26,
       "history": [
         {
           "date": "2024-12-25",
@@ -10179,10 +10179,6 @@
         {
           "date": "2026-12-24",
           "value": 161.81
-        },
-        {
-          "date": "2026-12-25",
-          "value": 161.91
         }
       ]
     }

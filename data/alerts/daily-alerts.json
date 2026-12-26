@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-25T10:31:03+09:00",
+  "updated": "2026-12-26T10:28:15+09:00",
   "alerts": [
     {
       "commodity": "copper",
       "name": "LME Copper",
-      "current": 5.5135,
-      "change_pct": 1.89,
-      "price_alert": "📈 上昇",
+      "current": 5.455,
+      "change_pct": 0.81,
+      "price_alert": "→ 横ばい",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)に影響。LME銅$100変動で±¥25億",
-      "severity": "medium"
+      "severity": "low"
     },
     {
       "commodity": "gold",
@@ -34,23 +34,23 @@
     {
       "commodity": "brent",
       "name": "Brent Crude",
-      "current": 88.22,
-      "change_pct": -2.68,
-      "price_alert": "📉 下落",
+      "current": 90.8,
+      "change_pct": 0.17,
+      "price_alert": "→ 横ばい",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
-      "severity": "medium"
+      "severity": "low"
     },
     {
       "commodity": "usdjpy",
       "name": "USD/JPY",
-      "current": 161.91,
-      "change_pct": 0.06,
+      "current": 161.81,
+      "change_pct": 0.12,
       "price_alert": "→ 横ばい",
       "trend": "🔼 上昇トレンド（MA20>MA60）",
       "impact": "INPEX/日本製鉄/住友鉱山に影響。1円変動で各社±¥15-30億",
       "severity": "low"
     }
   ],
-  "summary": "銅は1.89%上昇、下降トレンド。金は0.78%上昇、下降トレンド。WTI原油は0.44%下落、下降トレンド。ブレント原油は2.68%下落、下降トレンド。ドル円は0.06%上昇、上昇トレンド。"
+  "summary": "銅は0.81%上昇、下降トレンド。金は0.78%上昇、下降トレンド。WTI原油は0.44%下落、下降トレンド。ブレント原油は0.17%上昇、下降トレンド。ドル円は0.12%上昇、上昇トレンド。"
 }
