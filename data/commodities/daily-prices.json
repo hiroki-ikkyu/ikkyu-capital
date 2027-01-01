@@ -1,21 +1,17 @@
 {
-  "updated": "2026-12-31T10:49:19+09:00",
+  "updated": "2027-01-01T10:58:40+09:00",
   "commodities": {
     "copper": {
       "name": "LME Copper",
       "unit": "$/lb",
-      "current": 5.488,
-      "prev_close": 5.378,
-      "change_pct": 2.05,
-      "week_ago": 5.3885,
-      "month_ago": 5.462,
-      "ma20": 5.4313,
-      "ma60": 5.962,
+      "current": 6.026,
+      "prev_close": 5.4325,
+      "change_pct": 10.92,
+      "week_ago": 5.411,
+      "month_ago": 5.504,
+      "ma20": 5.4504,
+      "ma60": 5.9516,
       "history": [
-        {
-          "date": "2024-12-30",
-          "value": 4.0455
-        },
         {
           "date": "2024-12-31",
           "value": 3.986
@@ -2026,25 +2022,25 @@
         },
         {
           "date": "2026-12-30",
-          "value": 5.488
+          "value": 5.4325
+        },
+        {
+          "date": "2026-12-31",
+          "value": 6.026
         }
       ]
     },
     "gold": {
       "name": "Gold",
       "unit": "$/oz",
-      "current": 3521.6,
-      "prev_close": 3564.2,
-      "change_pct": -1.2,
-      "week_ago": 3607.3,
-      "month_ago": 3665.8,
-      "ma20": 3689.17,
-      "ma60": 3872.63,
+      "current": 3588.9,
+      "prev_close": 3533.6,
+      "change_pct": 1.56,
+      "week_ago": 3618.6,
+      "month_ago": 3627.7,
+      "ma20": 3685.24,
+      "ma60": 3862.86,
       "history": [
-        {
-          "date": "2024-12-30",
-          "value": 2618.1
-        },
         {
           "date": "2024-12-31",
           "value": 2641.0
@@ -4055,25 +4051,25 @@
         },
         {
           "date": "2026-12-30",
-          "value": 3521.6
+          "value": 3533.6
+        },
+        {
+          "date": "2026-12-31",
+          "value": 3588.9
         }
       ]
     },
     "wti": {
       "name": "WTI Crude",
       "unit": "$/bbl",
-      "current": 77.74,
-      "prev_close": 78.93,
-      "change_pct": -1.51,
-      "week_ago": 84.34,
-      "month_ago": 82.4,
-      "ma20": 80.96,
-      "ma60": 88.29,
+      "current": 80.64,
+      "prev_close": 76.36,
+      "change_pct": 5.61,
+      "week_ago": 81.29,
+      "month_ago": 86.41,
+      "ma20": 80.58,
+      "ma60": 88.12,
       "history": [
-        {
-          "date": "2024-12-30",
-          "value": 70.99
-        },
         {
           "date": "2024-12-31",
           "value": 71.72
@@ -6084,25 +6080,25 @@
         },
         {
           "date": "2026-12-30",
-          "value": 77.74
+          "value": 76.36
+        },
+        {
+          "date": "2026-12-31",
+          "value": 80.64
         }
       ]
     },
     "brent": {
       "name": "Brent Crude",
       "unit": "$/bbl",
-      "current": 85.87,
-      "prev_close": 89.37,
-      "change_pct": -3.92,
-      "week_ago": 93.9,
-      "month_ago": 95.66,
-      "ma20": 89.52,
-      "ma60": 97.67,
+      "current": 90.26,
+      "prev_close": 87.03,
+      "change_pct": 3.71,
+      "week_ago": 90.65,
+      "month_ago": 94.79,
+      "ma20": 89.32,
+      "ma60": 97.52,
       "history": [
-        {
-          "date": "2024-12-30",
-          "value": 74.39
-        },
         {
           "date": "2024-12-31",
           "value": 74.64
@@ -8113,25 +8109,25 @@
         },
         {
           "date": "2026-12-30",
-          "value": 85.87
+          "value": 87.03
+        },
+        {
+          "date": "2026-12-31",
+          "value": 90.26
         }
       ]
     },
     "usdjpy": {
       "name": "USD/JPY",
       "unit": "¥/$",
-      "current": 162.29,
+      "current": 162.43,
       "prev_close": 162.74,
-      "change_pct": -0.28,
+      "change_pct": -0.19,
       "week_ago": 161.61,
       "month_ago": 159.61,
-      "ma20": 161.54,
+      "ma20": 161.55,
       "ma60": 159.56,
       "history": [
-        {
-          "date": "2024-12-31",
-          "value": 156.99
-        },
         {
           "date": "2025-01-02",
           "value": 157.72
@@ -10194,7 +10190,7 @@
         },
         {
           "date": "2026-12-31",
-          "value": 162.29
+          "value": 162.43
         }
       ]
     }
