@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-01T10:58:40+09:00",
+  "updated": "2027-01-02T11:06:09+09:00",
   "alerts": [
     {
       "commodity": "copper",
       "name": "LME Copper",
-      "current": 6.026,
-      "change_pct": 10.92,
+      "current": 5.9815,
+      "change_pct": 10.11,
       "price_alert": "⚠️ 急騰",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)に影響。LME銅$100変動で±¥25億",
@@ -14,8 +14,8 @@
     {
       "commodity": "gold",
       "name": "Gold",
-      "current": 3588.9,
-      "change_pct": 1.56,
+      "current": 3596.7,
+      "change_pct": 1.79,
       "price_alert": "📈 上昇",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "住友鉱山(5713)の副産物利益に影響。金$100/ozで±¥80億",
@@ -24,8 +24,8 @@
     {
       "commodity": "wti",
       "name": "WTI Crude",
-      "current": 80.64,
-      "change_pct": 5.61,
+      "current": 80.87,
+      "change_pct": 5.91,
       "price_alert": "⚠️ 急騰",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
@@ -34,8 +34,8 @@
     {
       "commodity": "brent",
       "name": "Brent Crude",
-      "current": 90.26,
-      "change_pct": 3.71,
+      "current": 90.33,
+      "change_pct": 3.79,
       "price_alert": "⚠️ 急騰",
       "trend": "🔽 下降トレンド（MA20<MA60）",
       "impact": "INPEX(1605)に影響。原油$1変動で±¥50億",
@@ -52,5 +52,5 @@
       "severity": "low"
     }
   ],
-  "summary": "銅は10.92%上昇、下降トレンド。金は1.56%上昇、下降トレンド。WTI原油は5.61%上昇、下降トレンド。ブレント原油は3.71%上昇、下降トレンド。ドル円は0.19%下落、上昇トレンド。"
+  "summary": "銅は10.11%上昇、下降トレンド。金は1.79%上昇、下降トレンド。WTI原油は5.91%上昇、下降トレンド。ブレント原油は3.79%上昇、下降トレンド。ドル円は0.19%下落、上昇トレンド。"
 }
